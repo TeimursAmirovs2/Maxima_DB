@@ -6,13 +6,6 @@ database = sqlite3.connect("veikals.db")
 cursor = database.cursor()
 
 
-#Izveidot tabulu ar klientiem
-cursor.execute("""
-    CREATE TABLE IF NOT EXISTS klienti(
-        klienti_id INTEGER PRIMARY KEY,
-        vards TEXT NOT NULL,
-        uzvards TEXT NOT NULL)
-""")
 
 #Izveidot tabulu ar precem
 cursor.execute("""
